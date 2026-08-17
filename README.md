@@ -100,7 +100,7 @@ pip install -r submission/requirements.txt
 ## 7. 브랜치 전략
 
 - `main`: 항상 "현재 제출 가능한 최고 버전" 상태 유지
-- 작업은 `feature/`, `model/`, `cv/` prefix 브랜치에서 진행 후 매일 저녁 병합
+- 작업은 `feature/`, `model/`, `cv/` prefix 브랜치에서 진행 후 병합
 - 예: `feature-momentum`, `model-lgbm-v2`, `cv-groupkfold`
 
 ## 8. 실험 로그
