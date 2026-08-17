@@ -1,0 +1,28 @@
+# 대용량 원본 데이터 (용량 문제로 git 제외, 팀원끼리 별도 공유)
+data/*.csv
+data/*.zip
+!data/data_description.md
+
+# 학습된 모델 (필요시 git-lfs로 관리하거나 클라우드 스토리지 링크 공유)
+models/saved/*.pkl
+*.pkl
+
+# 제출용 zip
+submission/*.zip
+baseline_submit.zip
+
+# 노트북 체크포인트
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# 환경설정
+.env
