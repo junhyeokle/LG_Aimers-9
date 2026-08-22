@@ -1,18 +1,45 @@
-.venv/
-__pycache__/
-*.pyc
-.DS_Store
-
+# 대용량 원본 데이터 (용량 문제로 git 제외, 팀원끼리 별도 공유)
 data/*.csv
-models/saved/
+data/*.zip
+!data/data_description.md
+
+# 학습된 모델 (필요시 git-lfs로 관리하거나 클라우드 스토리지 링크 공유)
+models/saved/*.pkl
+*.pkl
+*.cbm
 model/
 submission/model/
 submission/build_a/model/
 submission/build_b/model/
 submission/model_out/
+
+# 제출용 zip
 submission/*.zip
-output/
-catboost_info/
+baseline_submit.zip
 baseline_submit/
+
+# CatBoost 학습 로그
+catboost_info/
+
+# 결과물
+output/
+
+# 노트북 체크포인트
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# 환경설정
+.env
+
+# 도구별 로컬 상태
 .omc/
 .claude/
